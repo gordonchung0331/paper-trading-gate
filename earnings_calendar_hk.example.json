@@ -1,0 +1,14 @@
+{
+  "_instructions": [
+    "Template only — contains no real dates.",
+    "Copy to earnings_calendar_hk.json, verify distributions/",
+    "rebalances/major events for the HK ETF watchlist, then set",
+    "updated_at to today. Null updated_at fails closed by design."
+  ],
+  "earnings": {
+    "3033": [], "3067": [], "2822": [], "2823": [], "3443": [],
+    "3110": [], "2846": [], "3030": [], "2840": []
+  },
+  "major_events": [],
+  "updated_at": null
+}

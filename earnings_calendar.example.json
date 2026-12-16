@@ -1,0 +1,20 @@
+{
+  "_instructions": [
+    "Template only — contains no real dates.",
+    "Copy to earnings_calendar.json, fill in VERIFIED earnings dates",
+    "for every watchlist symbol plus major macro events, then set",
+    "updated_at to today (YYYY-MM-DD). Refresh weekly: a missing or",
+    "stale (>7 days) calendar fails closed and blocks all entries.",
+    "An empty list means 'verified: no earnings' (e.g. ETFs) — only",
+    "use it after actually checking."
+  ],
+  "earnings": {
+    "WMT": [], "PYPL": [], "INTC": [], "NVDA": [], "UBER": [],
+    "PFE": [], "BAC": [], "ORCL": [], "SOFI": [], "NKE": [],
+    "SMCI": [], "HOOD": [], "SH": [], "PSQ": []
+  },
+  "major_events": [
+    {"date": "YYYY-MM-DD", "label": "example: FOMC decision", "symbols": []}
+  ],
+  "updated_at": null
+}

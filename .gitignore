@@ -1,0 +1,9 @@
+logs/
+*.jsonl
+KILL
+KILL-*
+.env
+__pycache__/
+*.pyc
+earnings_calendar.json
+earnings_calendar_hk.json
